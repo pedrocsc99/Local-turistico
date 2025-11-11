@@ -29,11 +29,12 @@
 }
 
 body{
- font-family: var(--font-family);
+font: var(--paragrath);
  margin-block: 88px 48px;
 }
 .container{
  max-width: 1120px;
  margin:auto ;
 }
+
 
