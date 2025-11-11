@@ -5,7 +5,7 @@
 }
 :root{
   --background-default:#F5F4F0;
-  --border-primary:#D9D9D9;
+  --border-primary:#d9d9d999;
 
   --text-primary:#1B1B1B;
   --text-secondary:#333333;
@@ -19,12 +19,12 @@
 
   --font-family:"Open Sans", sans-serif;
 
-  --h1: 800 36px var(--font-family);
-  --h2: 800 32px var(--font-family);
-  --h3: 800 28px var(--font-family);
-  --headline: 800 16px var(--font-family);
-  --paragrath : 400 16px var(--font-family);
-  --subtitle : italic 400 16px var(--font-family);
+  --h1: bold 36px var(--font-family);
+  --h2: bold 32px var(--font-family);
+  --h3: bold 28px var(--font-family);
+  --headline: bold 16px var(--font-family);
+  --paragrath : normal 16px var(--font-family);
+  --subtitle : italic 16px var(--font-family);
 
 }
 

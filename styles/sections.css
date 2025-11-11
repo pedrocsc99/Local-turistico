@@ -4,14 +4,24 @@ li{
     margin-left: 8px;
   }
 
-.sec-1 {
-  border-bottom: 1px solid var(--border-primary);
   img{
+  width: 100%;
   max-width: 1120px;
+  object-fit: cover;
   border-radius: 28px;
   margin-bottom: 24px;
   }
+  span{
+  color:var(--text-secondary);
+  font-weight: bold;
+  }
 
+  h3{
+    font: var(--h3);
+    padding-left: 8px;
+  }
+.sec-1 {
+  border-bottom: 1px solid var(--border-primary);
   h2{
     color: var(--text-headline);
     text-transform: uppercase;
@@ -27,6 +37,7 @@ li{
     color: var(--text-secondary);
     font: var(--subtitle);
     margin-bottom: 40px;
+    text-align: center;
   }
 }
 .sec-2{
@@ -43,15 +54,7 @@ li{
     font: var(--h1);
     margin-bottom: 8px;
   }
-   img{
-  max-width: 1120px;
-  border-radius: 28px;
-  margin-bottom: 24px;
-  }
   p{
-    color:var(--text-secondary);
-  }
-  span{
     color:var(--text-secondary);
   }
   li{
@@ -68,18 +71,12 @@ li{
     font: var(--h1);
     margin-bottom: 8px;
   }
-   img{
-  max-width: 1120px;
-  border-radius: 28px;
-  margin-bottom: 24px;
+  img{
+    max-height: 350px;
   }
   p{
     color:var(--text-secondary);
     margin-block: 8px;
-  }
-  span{
-    color:var(--text-secondary);
-    font-weight: 800;
   }
   li{
     color: var(--accent-blue);
@@ -89,19 +86,13 @@ li{
 .sec-4{
   margin-bottom: 64px;
 
-  img{
-  max-width: 1120px;
-  border-radius: 28px;
-  margin-bottom: 24px;
-  }
-    span{
-    color:var(--text-secondary);
-    font-weight: 800;
 
-  }
   li{
     color: var(--accent-blue);
    }
+    img{
+      max-height: 350px;
+    }
    p{
     color:var(--text-secondary);
     margin-block: 8px;
@@ -109,18 +100,14 @@ li{
 }
 .sec-5{
   margin-bottom: 64px;
-  
-  img{
-  max-width: 1120px;
-  border-radius: 28px;
-  margin-bottom: 24px;
-  }
     span{
     color:var(--text-secondary);
     font-weight: bold;
 
   }
-  
+  img{
+    max-height: 350px;
+  }
    p{
     color:var(--text-secondary);
     margin-block: 8px;
@@ -139,6 +126,8 @@ li{
 }
 
 .sec-6{
+  border-top: 1px solid var(--border-primary);
+  padding-top: 40px;
   text-align: center;
   margin-bottom: 65px;
   color: var(--text-secondary);
@@ -147,6 +136,10 @@ li{
 }
 footer{
   text-align: center;
+  img{
+    margin: 0;
+    width: 14px;
+  }
 }
 ul {
 list-style: none;
