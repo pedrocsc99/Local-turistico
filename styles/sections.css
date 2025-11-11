@@ -1,0 +1,146 @@
+.sec-1 {
+  border-bottom: 1px solid var(--border-primary);
+  img{
+  max-width: 1120px;
+  border-radius: 28px;
+  margin-bottom: 24px;
+  }
+
+  h2{
+    color: var(--text-headline);
+    text-transform: uppercase;
+    font: var(--headline);
+    margin-bottom: 8px;
+  }
+  h1{
+    color: var(--text-primary);
+    font: var(--h1);
+    margin-bottom: 40px;
+  }
+  p{
+    color: var(--text-secondary);
+    font: var(--subtitle);
+    margin-bottom: 40px;
+  }
+}
+.sec-2{
+  margin-bottom: 64px;
+  h2{
+    color: var(--text-headline);
+    text-transform: uppercase;
+    font: var(--headline);
+    margin-bottom: 2px;
+    margin-top: 64px;
+  }
+  h1{
+    color: var(--text-primary);
+    font: var(--h1);
+    margin-bottom: 8px;
+  }
+   img{
+  max-width: 1120px;
+  border-radius: 28px;
+  margin-bottom: 24px;
+  }
+  p{
+    color:var(--text-secondary);
+  }
+  span{
+    color:var(--text-secondary);
+  }
+  li{
+    color: var(--accent-blue);
+    font: var(--paragrath);
+    margin-left: 30px;
+    margin-bottom: 48px;
+  }
+
+  
+}
+.sec-3{
+  margin-bottom: 64px;
+  h1{
+    color: var(--text-primary);
+    font: var(--h1);
+    margin-bottom: 8px;
+  }
+   img{
+  max-width: 1120px;
+  border-radius: 28px;
+  margin-bottom: 24px;
+  }
+  p{
+    color:var(--text-secondary);
+    margin-block: 8px;
+  }
+  span{
+    color:var(--text-secondary);
+  }
+  li{
+    color: var(--accent-blue);
+    font: var(--paragrath);
+    margin-left: 30px;
+  }
+}
+
+.sec-4{
+  margin-bottom: 64px;
+
+  img{
+  max-width: 1120px;
+  border-radius: 28px;
+  margin-bottom: 24px;
+  }
+    span{
+    color:var(--text-secondary);
+  }
+  li{
+    color: var(--accent-blue);
+    font: var(--paragrath);
+    margin-left: 30px;
+  }
+   p{
+    color:var(--text-secondary);
+    margin-block: 8px;
+  }
+}
+.sec-5{
+  margin-bottom: 64px;
+  
+  img{
+  max-width: 1120px;
+  border-radius: 28px;
+  margin-bottom: 24px;
+  }
+    span{
+    color:var(--text-secondary);
+  }
+  li{
+    font: var(--paragrath);
+    margin-left: 30px;
+  }
+   p{
+    color:var(--text-secondary);
+    margin-block: 8px;
+  }
+}
+.purple{
+  color: var(--accent-purple);
+}
+
+.pink{
+    color: var(--accent-pink);
+}
+
+.orange{
+      color: var(--accent-orange)
+}
+
+.sec-6{
+  text-align: center;
+  margin-bottom: 65px;
+
+}
+footer{
+  text-align: center;
+}
